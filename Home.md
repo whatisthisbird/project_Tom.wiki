@@ -15,3 +15,7 @@ http://www.appcoda.com.tw/learnswift/ <--must read
 [一步一腳印的 iOS App 上架流程](http://www.appcoda.com.tw/ios-app-submission/)
 
 [iOS Human Interface Guidelines](https://developer.apple.com/ios/human-interface-guidelines/overview/design-principles/)
+
+**GOOGLE MAP**
+[開始使用 | Google Maps SDK for iOS](https://developers.google.com/maps/documentation/ios-sdk/start?hl=zh-tw)
+[A Swift Tutorial for Google Maps SDK](http://www.appcoda.com/google-maps-api-tutorial/)
